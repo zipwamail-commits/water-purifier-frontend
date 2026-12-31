@@ -1,0 +1,12 @@
+.admin .shell{grid-template-columns:230px minmax(0,1fr);background:#f4fbfb}
+.admin nav button:hover:not(.on){background:#ffffff1a}
+.admin main h2{margin-top:0;font-size:1.8rem}
+.admin .card{border:1px solid #d5eaea;max-width:none}
+.admin .stats strong{margin-top:8px}
+.admin .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.admin .bar{display:flex;align-items:center;gap:10px;margin:10px 0}
+.admin .bar span{width:110px;flex:none}
+.admin .bar i{height:16px;background:var(--deep);border-radius:4px}
+@media(max-width:700px){.admin .shell{grid-template-columns:1fr}}
+.admin .invoice{max-width:520px}.admin .invoice p{display:flex;justify-content:space-between;margin:6px 0}
+@media print{.admin nav,.admin main>:not(.invoice){display:none}.admin .shell{display:block}}
